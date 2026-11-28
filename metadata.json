@@ -1,0 +1,6 @@
+{
+  "name": "Royal Fitness Club",
+  "description": "Royal Fitness Club in Sikandrabad, Uttar Pradesh. Stronger Body. Sharper Mind. Better You.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
